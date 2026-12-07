@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "How Often Should You Service a Garage Door in Charlotte, NC?"
-date: 2026-12-07 10:00:00 -0500
+date: 2026-12-07 01:00:00 -0500
 ---
 
 Most garage doors open and close more than 1,000 times a year. That wear adds up, so a yearly check is a smart habit.
